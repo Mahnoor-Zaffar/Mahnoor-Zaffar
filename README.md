@@ -208,12 +208,12 @@
 
 <div align="center">
   <!-- DataCamp: AI Engineer -->
-  <a href="https://www.datacamp.com/certificate/YOUR_DATACAMP_ID">
+  <a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/cd10f5422cc53fc53df4bcd6d973e2f0a48c0e36?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa">
     <img src="https://img.shields.io/badge/DataCamp-AI%20Engineer-05192D?style=for-the-badge&logo=datacamp&logoColor=03EF62" alt="DataCamp AI Engineer" />
   </a>
 
   <!-- Codecademy: Full-Stack Engineer -->
-  <a href="https://www.codecademy.com/profiles/YOUR_USERNAME/certificates/YOUR_CERT_ID">
+  <a href="https://www.codecademy.com/profiles/mahnoor_zaffar/certificates/ffd0f42cce1a44e9a0108b365047a0a6">
     <img src="https://img.shields.io/badge/Codecademy-Full--Stack%20Engineer-1F2430?style=for-the-badge&logo=codecademy&logoColor=white" alt="Codecademy Full-Stack Engineer" />
   </a>
 
@@ -223,17 +223,17 @@
   </a>
 
   <!-- HackerRank: Software Engineer -->
-  <a href="https://www.hackerrank.com/certificates/YOUR_HACKERRANK_ID">
+  <a href="https://www.hackerrank.com/certificates/2e0d651408d1">
     <img src="https://img.shields.io/badge/HackerRank-Software%20Engineer-00EA64?style=for-the-badge&logo=hackerrank&logoColor=0E141E" alt="HackerRank Software Engineer" />
   </a>
 
   <!-- DataCamp: LLM & RAG Systems -->
-  <a href="#">
+  <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/b3567669aa012155aa91b8ca16e5625620fd905f">
     <img src="https://img.shields.io/badge/DataCamp-LLM%20%26%20RAG%20Systems%20(LangChain%20%7C%20Pinecone)-05192D?style=for-the-badge&logo=datacamp&logoColor=03EF62" alt="LLM & RAG Systems" />
   </a>
 
   <!-- DataCamp: LLMOps & Hugging Face -->
-  <a href="#">
+  <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/bff8c1ec383e2c4b81185fb86e69ab169140edfd">
     <img src="https://img.shields.io/badge/DataCamp-LLMOps%20%26%20Hugging%20Face-05192D?style=for-the-badge&logo=datacamp&logoColor=03EF62" alt="LLMOps & Hugging Face" />
   </a>
 </div>
