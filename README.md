@@ -16,7 +16,7 @@
   </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/googlechrome/10B981" width="14" valign="middle" /> &nbsp;&nbsp;<b>Portfolio:</b> <a href="https://mahnoorzaffar.dev"><samp>[mahnoorzaffar.dev](https://mahnoorzaffar.dev)</samp></a>
+  <img src="https://cdn.simpleicons.org/googlechrome/10B981" width="14" valign="middle" /> &nbsp;&nbsp;<b>Portfolio:</b> <a href="[https://mahnoorzaffar.dev](https://www.mahnoorzaffar.dev/)"><samp>mahnoorzaffar.dev</samp></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/gmail/EA4335" width="14" valign="middle" /> &nbsp;&nbsp;<b>Contact:</b> <a href="mailto:mahnoor.zaffar.dev@gmail.com"><samp>mahnoor.zaffar.dev@gmail.com</samp></a>
 </p>
