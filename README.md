@@ -22,6 +22,14 @@
 </p>
 </div>
 
+## Open Source Highlights
+
+- **OWASP legacy2mcp** — Added read-only FHIR endpoint discovery and a read-only SAP adapter for enterprise integrations. [FHIR PR #303](https://github.com/OWASP/legacy2mcp/pull/303) · [SAP PR #177](https://github.com/OWASP/legacy2mcp/pull/177)
+- **Temporal Rust SDK** — Fixed worker heartbeats that could report zero task slots and pollers with buffered metrics. [Merged PR #1593](https://github.com/temporalio/sdk-rust/pull/1593)
+- **VidXP** — Added a reproducible video-indexing benchmark to compare pipeline stages and detect performance regressions. [Merged PR #128](https://github.com/grayhatdevelopers/vidxp/pull/128)
+
+[View all open-source contributions](https://github.com/Mahnoor-Zaffar/oss-contributions)
+
 
 
 
