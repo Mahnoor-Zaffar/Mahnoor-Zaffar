@@ -11,7 +11,7 @@
 
 
  <p>
-    I engineer resilient, end-to-end AI infrastructure; pecializing in tool-calling agents, deterministic evaluation pipelines, real-time event loops, and containerized backend systems that scale under load.<br><br>
+    I engineer resilient, end-to-end AI infrastructure; specializing in tool-calling agents, deterministic evaluation pipelines, real-time event loops, and containerized backend systems that scale under load.<br><br>
     <i>When I'm not deep in Python, FastAPI, or distributed traces, I'm usually negotiating a peace treaty with my latest codebase bug.</i>
   </p>
 
