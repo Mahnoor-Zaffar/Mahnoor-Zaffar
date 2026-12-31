@@ -3,7 +3,7 @@
 
 <div align="center">
   <h1> Hi,   I'm Mahnoor </h1>
-  <h3><samp>AI Solutions Engineer • Production AI Systems • Real-Time Applications • Developer Infrastructure</samp></h3>
+  <h3><samp>Backend &amp; AI Engineer • Production AI Systems • Real-Time Applications • Developer Infrastructure</samp></h3>
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Building+Autonomous+AI+Agents+%26+LLM+Pipelines;Engineering+Low-Latency+Real-Time+Systems;Self-Healing+Container+%26+Dev+Infrastructure" alt="Typing SVG" />
@@ -24,7 +24,7 @@
 
 ## Open Source Highlights
 
-- **OWASP legacy2mcp** — Added read-only FHIR endpoint discovery and a read-only SAP adapter for enterprise integrations. [FHIR PR #303](https://github.com/OWASP/legacy2mcp/pull/303) · [SAP PR #177](https://github.com/OWASP/legacy2mcp/pull/177)
+- **OWASP legacy2mcp** — Added typed, allowlist-only adapters for Java RMI, CORBA and read-only SAP, plus FHIR endpoint discovery. [RMI PR #488](https://github.com/OWASP/legacy2mcp/pull/488) · [CORBA PR #548](https://github.com/OWASP/legacy2mcp/pull/548) · [SAP PR #177](https://github.com/OWASP/legacy2mcp/pull/177) · [FHIR PR #303](https://github.com/OWASP/legacy2mcp/pull/303)
 - **Temporal Rust SDK** — Fixed worker heartbeats that could report zero task slots and pollers with buffered metrics. [Merged PR #1593](https://github.com/temporalio/sdk-rust/pull/1593)
 - **VidXP** — Added a reproducible video-indexing benchmark to compare pipeline stages and detect performance regressions. [Merged PR #128](https://github.com/grayhatdevelopers/vidxp/pull/128)
 
@@ -146,50 +146,55 @@
 <details open>
   <summary><samp><b>01 // CuePilot</b> — Real-Time Desktop AI Assistant &nbsp;[React 19 · Electron · FastAPI · pgvector · OpenTelemetry]</samp></summary>
   <br>
-  Low-latency desktop AI assistant powered by a streaming WebSocket backend, hybrid vector memory, Redis state management, and end-to-end distributed tracing.<br><br>
+  A real-time desktop copilot that streams grounded answers over a single WebSocket, with hybrid BM25 and pgvector retrieval.<br><br>
   <samp><b>PIPELINE:</b> [Desktop Client] ──► [WebSocket Stream] ──► [pgvector + Redis] ──► [Traced Response]</samp><br>
   <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Real-time event loops · Vector search · Stateful caching · OpenTelemetry observability</samp><br>
-  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>React 19</code> <code>Electron</code> <code>FastAPI</code> <code>WebSockets</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>OpenTelemetry</code>
+  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>React 19</code> <code>Electron</code> <code>FastAPI</code> <code>WebSockets</code> <code>PostgreSQL</code> <code>pgvector</code> <code>Redis</code> <code>OpenTelemetry</code><br>
+  <samp><b>LINKS:</b> &nbsp;&nbsp;&nbsp;<a href="https://github.com/Mahnoor-Zaffar/CuePilot-Real-Time-Hybrid-Autonomous-Assistant#try-it-without-cloning">Try it</a> · <a href="https://www.mahnoorzaffar.dev/#case-cuepilot">Case study</a> · <a href="https://github.com/Mahnoor-Zaffar/CuePilot-Real-Time-Hybrid-Autonomous-Assistant">Code</a></samp>
   <br><br>
 </details>
 
 <details open>
-  <summary><samp><b>02 // ContainerOps AI</b> — Autonomous Infrastructure Operations &nbsp;[Python · Docker · MCP · PostgreSQL]</samp></summary>
+  <summary><samp><b>02 // ContainerOps AI</b> — AI-Assisted Container Operations &nbsp;[Python · Docker · MCP · PostgreSQL]</samp></summary>
   <br>
-  An AI-powered operations system that detects container failures, investigates root causes across logs and metrics, executes controlled remediation, and verifies system recovery.<br><br>
-  <samp><b>PIPELINE:</b> [Detect] ──► [Inspect] ──► [Diagnose] ──► [Act] ──► [Verify]</samp><br>
-  <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;AI agents · Container operations · Observability · Tool calling · Automated recovery</samp><br>
-  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>MCP</code> <code>PostgreSQL</code> <code>LLMs</code>
+  A production-minded container stack operated by an AI agent through Docker MCP, with permission tiers and a propose, approve, act and verify workflow.<br><br>
+  <samp><b>PIPELINE:</b> [Observe] ──► [Reason] ──► [Propose] ──► [Approve] ──► [Act] ──► [Verify]</samp><br>
+  <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;AI agents · Container operations · Observability · Tool permission tiers · Recovery checks</samp><br>
+  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>MCP</code> <code>PostgreSQL</code> <code>LLMs</code><br>
+  <samp><b>LINKS:</b> &nbsp;&nbsp;&nbsp;<a href="https://github.com/Mahnoor-Zaffar/ContainerOps-AI/blob/main/DEMO.md">Demo script</a> · <a href="https://www.mahnoorzaffar.dev/#case-containerops-ai">Case study</a> · <a href="https://github.com/Mahnoor-Zaffar/ContainerOps-AI">Code</a></samp>
   <br><br>
 </details>
 
 <details>
-  <summary><samp><b>03 // Tayari.ai</b> — AI Technical Interview Platform &nbsp;[Next.js · FastAPI · LangChain · Pinecone]</samp></summary>
+  <summary><samp><b>03 // Tayari.ai</b> — AI Mock Interview Platform &nbsp;[Next.js · FastAPI · PostgreSQL · Redis]</samp></summary>
   <br>
-  Simulates realistic software engineering interviews through real-time conversation, adaptive questioning, and structured technical evaluation—built as an end-to-end AI product.<br><br>
-  <samp><b>PIPELINE:</b> [Live Session] ──► [Hybrid RAG] ──► [Adaptive Agent] ──► [Evaluation Rubric]</samp><br>
+  An AI mock interview platform for software engineers, with live voice sessions, coding, system design and behavioral rounds, and structured feedback.<br><br>
+  <samp><b>PIPELINE:</b> [Resume + JD] ──► [Live Session] ──► [State Machine] ──► [Structured Evaluation]</samp><br>
   <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Real-time AI systems · LLM orchestration · Conversational state · Structured evaluation pipelines</samp><br>
-  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>LangChain</code> <code>LlamaIndex</code> <code>Pinecone</code> <code>ChromaDB</code> <code>Docker</code>
+  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>WebSockets</code> <code>PostgreSQL</code> <code>Redis</code> <code>OpenAI API</code> <code>Docker</code><br>
+  <samp><b>LINKS:</b> &nbsp;&nbsp;&nbsp;<a href="https://github.com/Mahnoor-Zaffar/Tayari.ai#screenshots">Screenshots</a> · <a href="https://www.mahnoorzaffar.dev/#case-tayari-ai">Case study</a> · <a href="https://github.com/Mahnoor-Zaffar/Tayari.ai">Code</a></samp>
   <br><br>
 </details>
 
 <details>
-  <summary><samp><b>04 // VocalFlux</b> — Real-Time Speech Intelligence &nbsp;[Python · WebSockets · Whisper · Next.js]</samp></summary>
+  <summary><samp><b>04 // VocalFlux</b> — Real-Time Speech-to-Text &nbsp;[Python · WebSockets · Whisper · Next.js]</samp></summary>
   <br>
-  Converts live conversations into structured insights through streaming transcription, speaker analytics, speech metrics, and low-latency conversational AI.<br><br>
-  <samp><b>PIPELINE:</b> [Audio Stream] ──► [WebSocket Buffer] ──► [Whisper ASR] ──► [Insight Engine]</samp><br>
-  <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Streaming systems · Real-time audio pipelines · Low-latency inference · Speaker analysis</samp><br>
-  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>Whisper</code> <code>Next.js</code> <code>Docker</code>
+  A real-time speech-to-text system that streams microphone audio over WebSockets to Whisper and returns incremental transcripts.<br><br>
+  <samp><b>PIPELINE:</b> [Microphone] ──► [WebSocket] ──► [Bounded Queue] ──► [Whisper] ──► [Live Transcript]</samp><br>
+  <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Streaming systems · Real-time audio pipelines · Bounded concurrency · Incremental transcripts</samp><br>
+  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>Whisper</code> <code>Next.js</code> <code>Docker</code><br>
+  <samp><b>LINKS:</b> &nbsp;&nbsp;&nbsp;<a href="https://github.com/Mahnoor-Zaffar/vocal_flux#local-development">Run locally</a> · <a href="https://github.com/Mahnoor-Zaffar/vocal_flux#architecture">Architecture</a> · <a href="https://github.com/Mahnoor-Zaffar/vocal_flux">Code</a></samp>
   <br><br>
 </details>
 
 <details>
-  <summary><samp><b>05 // Issue Alert</b> — Event-Driven AI DevOps &nbsp;[TypeScript · Node.js · GitHub Webhooks · OpenAI]</samp></summary>
+  <summary><samp><b>05 // Issue Alert</b> — GitHub Issue &amp; PR Triage &nbsp;[Python · FastAPI · SQLite · React 19]</samp></summary>
   <br>
-  Monitors GitHub repositories, analyzes newly opened issues against codebase context, identifies potential causes, and generates actionable engineering recommendations.<br><br>
-  <samp><b>PIPELINE:</b> [Webhook Trigger] ──► [Repo Context] ──► [Root-Cause Analysis] ──► [Automated Triage]</samp><br>
-  <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Event-driven architecture · Webhook processing · Repository-aware LLM analysis · DevOps automation</samp><br>
-  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>TypeScript</code> <code>Node.js</code> <code>OpenAI API</code> <code>GitHub API</code> <code>Webhooks</code> <code>REST</code>
+  A local-first tool that finds open GitHub issues, checks whether each one is still claimable, and drafts triage reports with an LLM.<br><br>
+  <samp><b>PIPELINE:</b> [Poll / Webhook] ──► [Claimability Check] ──► [Repo Context] ──► [LLM Triage] ──► [SSE Dashboard]</samp><br>
+  <samp><b>ENG:</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Background worker · Deterministic policy engine · Rate-limit budgeting · Bounded retries</samp><br>
+  <samp><b>STACK:</b> &nbsp;&nbsp;&nbsp;</samp><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>React 19</code> <code>GitHub GraphQL + REST</code> <code>SSE</code><br>
+  <samp><b>LINKS:</b> &nbsp;&nbsp;&nbsp;<a href="https://github.com/Mahnoor-Zaffar/Issue_Alert#quick-start">Run locally</a> · <a href="https://github.com/Mahnoor-Zaffar/Issue_Alert#claimability-engine">Design write-up</a> · <a href="https://github.com/Mahnoor-Zaffar/Issue_Alert">Code</a></samp>
   <br><br>
 </details>
 
@@ -225,11 +230,6 @@
     <img src="https://img.shields.io/badge/Codecademy-Full--Stack%20Engineer-1F2430?style=for-the-badge&logo=codecademy&logoColor=white" alt="Codecademy Full-Stack Engineer" />
   </a>
 
-  <!-- AWS: Generative AI -->
-  <a href="https://www.credly.com/badges/YOUR_CREDLY_ID">
-    <img src="https://img.shields.io/badge/AWS-Generative%20AI-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS Generative AI" />
-  </a>
-
   <!-- HackerRank: Software Engineer -->
   <a href="https://www.hackerrank.com/certificates/2e0d651408d1">
     <img src="https://img.shields.io/badge/HackerRank-Software%20Engineer-00EA64?style=for-the-badge&logo=hackerrank&logoColor=0E141E" alt="HackerRank Software Engineer" />
@@ -259,32 +259,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-## Open Source
-
-<p align="center">
-  <samp>
-    <b>CONTRIBUTIONS:</b> &nbsp;
-    <a href="https://github.com/vllm-project">vLLM</a> &nbsp;/&nbsp;
-    <a href="https://github.com/QwenLM">Qwen AI</a> &nbsp;/&nbsp;
-    <a href="https://github.com/nodejs">Node.js</a> &nbsp;/&nbsp;
-    <a href="https://github.com/pandas-dev">pandas</a> &nbsp;/&nbsp;
-    <a href="https://github.com/sktime">sktime</a> &nbsp;/&nbsp;
-    <a href="https://github.com/greyhatdevelopers">GreyhatDevelopers</a> &nbsp;/&nbsp;
-    <a href="https://github.com/codecademy">Codecademy</a> &nbsp;/&nbsp;
-    <a href="https://github.com/aneagoie">Zero To Mastery</a>
-  </samp>
-</p>
 
 
 
